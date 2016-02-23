@@ -1,6 +1,6 @@
 # Lab2 Preview report
 ## Topic
-* Introduce kermit, U-boot and the function of root
+* Introduce kermit and the meaning of U-boot and TFTP 
 
 
 ## Step
@@ -21,5 +21,25 @@
 
   Because Kermit can be easily used to customize its behavior by using appropriate initialization commends, I think we it may be useful in follow-up labs.
 
-##Introduce U-boot
-**Introduction**
+## U-boot,the standard boot loader used in ARM boards
+1. U-Boot is a typical free software project
+2. Assuming that your board is already supported by U-Boot,
+there should be one entry corresponding to your board in the
+boards.cfg file.
+3. Connect the target to the host through a serial console 
+
+**Compiling U-boot**
+* U-Boot must be configured before being compiled -- make _BOARDNAME_defconfig_
+* Make sure that the cross-compiler is available in PATH --  if your cross-compiler executable is _arm-linux-gcc_:
+make _CROSS_COMPILE=arm-linux-_
+* The main result is a _u-boot.bin_ file, which is the U-Boot
+image
+
+## TFTP, Trivial File Transfer Protocol
+1. Network transfer from the development workstation to U-Boot
+on the target takes place through TFTP
+2. Somewhat similar to FTP, but without authentication and over
+UDP
+
+  
+  
