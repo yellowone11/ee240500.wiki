@@ -18,4 +18,5 @@
   Kermit executes the commands in its initialization file, .kermrc, in your home directory before it executes any other commands, so this can be easily used to customize its behavior using appropriate initialization commands.
 
 **Related part to our lab**
+
   Beacause Kermit can be easily used to customize its behavior by using appropriate initialization commends, I think we it may be useful in follow-up labs.  
