@@ -26,8 +26,20 @@
 2. Assuming that your board is already supported by U-Boot,
 there should be one entry corresponding to your board in the
 boards.cfg file.
-3. Connect the target to the host through a serial console 
-
+3. Connect the target to the host through a serial console, Power-up the board. On the serial console, you will see
+something like:
+```
+U-Boot 2013.04 (May 29 2013 - 10:30:21)
+OMAP36XX/37XX-GP ES1.2, CPU-OPP2, L3-165MHz, Max CPU Clock 1 Ghz
+IGEPv2 + LPDDR/NAND
+I2C: ready
+DRAM: 512 MiB
+NAND: 512 MiB
+MMC: OMAP SD/MMC: 0
+Die ID #255000029ff800000168580212029011
+Net: smc911x-0
+U-Boot #
+```
 **Compiling U-boot**
 * U-Boot must be configured before being compiled -- make _BOARDNAME_defconfig_
 * Make sure that the cross-compiler is available in PATH --  if your cross-compiler executable is _arm-linux-gcc_:
