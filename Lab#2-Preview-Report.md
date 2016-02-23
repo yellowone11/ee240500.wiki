@@ -15,7 +15,7 @@
 
   Kermit is a suite of computer programs for many types of computers that implements that protocol as well as other communication functions ranging from terminal emulation to automation of communications tasks through a high-level cross-platform scripting language. The software is transport-independent, operating over TCP/IP connections in traditional clear-text mode or secured by SSH, SSL/TLS, or Kerberos IV or V, as well as over serial-port connections, modems, and other communication methods.
 
-  Kermit executes the commands in its initialization file, .kermrc, in your home directory before it executes any other commands, so this can be easily used to customize its behavior using appropriate initialization commands.
+  Before Kermit executes any other commands, it will execute the commands in its initialization file, .kermrc, in your home directory. This characteristic makes Kermit can be easily used to customize its behavior by using appropriate initialization commands.
 
 **Related part to our lab**
 
