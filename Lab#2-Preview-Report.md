@@ -19,4 +19,4 @@
 
 **Related part to our lab**
 
-  Beacause Kermit can be easily used to customize its behavior by using appropriate initialization commends, I think we it may be useful in follow-up labs.  
+  Because Kermit can be easily used to customize its behavior by using appropriate initialization commends, I think we it may be useful in follow-up labs.  
