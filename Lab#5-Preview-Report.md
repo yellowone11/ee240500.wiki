@@ -28,6 +28,7 @@ AngularJS's design goals include:
 
 In our lab, we will construct a platform for sensor data acquisition based on our Nitrogen6X board. 
 The platform includes another micro-controller board (FRDM-KL25Z) with a 3D accelerometer and a touch sensor, httpd servers on Nitrogen6X, programs that fetch sensor data, and also a dynamic web page to display the data graphically.
+
 So these items which is mentioned above will be very important tool in our lab. 
 
 
