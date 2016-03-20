@@ -8,8 +8,9 @@
 
 # Schematic or flow diagram of your system
 ## Schematic
-!![](https://github.com/yellowone11/ee240500/blob/master/Screen%20Shot%202016-03-20%20at%209.48.09%20PM.png)
-## flow of mysystem
+![](https://github.com/yellowone11/ee240500/blob/master/Screen%20Shot%202016-03-20%20at%2010.40.56%20PM.png)
+## Procedure
   1. 利用三軸加速計上的reset鍵來控制三軸加速計記錄加速度的開始與結束
-  2. 將記錄到的三軸加速度與時間數據經由Nitrogen6X board 存到PC端分別為 [ax(t),ay(t),az(t)]
-  3. 利用[ax(t),ay(t),az(t)] 計算出
+  2. 將記錄到的三軸加速度與時間數據經由Nitrogen6X board 存到PC端 [ax(t),ay(t),az(t)]
+  3. 在PC端利用[ax(t),ay(t),az(t)]計算出三軸的速度以及位移
+  4. 將這些存取或計算得到的data顯示在網頁上，並且模擬三軸加速計移動的路徑
