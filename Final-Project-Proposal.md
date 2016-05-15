@@ -7,6 +7,7 @@ TSP的目的find a minimum TSP (Travelling Salesman Problem) tour，就是圖上
 2. 在擺設紅色區塊後，許多點的連線在二維空間座標裡是斜線，這代表車子要能轉所有角度，而且精度要非常高，需要想個高精度的轉角度方法。
 3. 車子走的座標在二維上，但是我們沒有辦法隨時定位車子的實際座標，如果有很多斜線的走法，要保證走到每個色塊後，座標都沒有太大的誤差，這裡是困難的地方。
 4. TSP演算法的精簡化，一般來說用branch and bound的方法就能找出來，但是這方法可能比較慢。
+
 # List of software or hardware components:
 1.Nitrogen6X board
 2.webcam
