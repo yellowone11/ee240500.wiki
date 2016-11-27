@@ -31,7 +31,8 @@ Input : 用webcam空拍（以上圖為例）
 
   得到圓心座標（也就是城市座標）後，必須判斷任兩座城市之間是否有路徑存在，我們的方法是由從圓心座標周圍取一個方形為範圍，然後沿著方形周圍去尋找與綠色二元影像的交集，然後把這些點存起來，再將任兩個圓心周圍找到每個點各自做連線，以這些連線與綠色二元影像取交集，將這些不為零的點的數目存起來，如果有任意兩點找到的交集點數大於threshold值就判斷兩城市之間有路徑存在。
 4. Output
- 輸出為一組txt檔，citydist.txt 與 citynum.txt ，citydist.txt 提供各個城市間的距離，若路徑不存在則回傳0, citynum.txt 則提供各個城市的座標（圓心座標）
+ 輸出為一組txt檔，citydist.txt 與 citynum.txt ，citydist.txt 提供各個城市間的距離，若路徑不存在則回傳0, citynum.txt 則提供各個城市的座標（圓心座標）,如圖![](https://github.com/yellowone11/ee240500/blob/master/result.png)
+
 
 ## Video demo
 https://www.youtube.com/watch?v=YKK04VTwRe0
