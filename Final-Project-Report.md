@@ -17,7 +17,7 @@ TSP的目的是find a minimum TSP tour圖上有幾個城鎮，而商人要計算
 4. 車子接受訊號並產生反應
 
 ## Opencv image Processing
-Input : 用webcam空拍（以上圖為例）
+Input : 利用webcam空拍，儲存之影像（以上圖為例）
 
 1. 顏色辨識
 
